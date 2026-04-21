@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.local
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+backend/.venv/
+backend/db.sqlite3
